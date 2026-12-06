@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f3e6">
+  <title>Grupo Educacional São Domingos — Colégio São Domingos &amp; Escola Harmonia</title>
+  <meta name="description" content="40 anos educando com amor, valores e excelência em Arcoverde-PE. Colégio São Domingos e Escola Harmonia: da Educação Infantil ao Ensino Médio 2027.">
+  <link rel="icon" type="image/jpeg" href="assets/logos/favicon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Patrick+Hand&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+  <a class="skip" href="#segmentos">Pular para os segmentos</a>
+
+  <!-- TOPO: tira de papel com borda inferior rasgada -->
+  <header class="topbar" data-topbar>
+    <a class="brand" href="#topo" aria-label="Grupo Educacional São Domingos, início">
+      <img class="brand__logo" src="assets/logos/grupo-40-anos.png" alt="Grupo Educacional São Domingos — 40 Anos">
+      <span class="brand__badge">Desde 1986</span>
+    </a>
+
+    <nav class="nav" aria-label="Seções">
+      <a href="#segmentos">Segmentos</a>
+      <a href="#escolas">Escolas &amp; Equipe</a>
+      <a href="#projetos">Na Prática</a>
+      <a href="#vivencias">Cadernos &amp; Portais</a>
+      <a href="#contato">Matrículas</a>
+    </nav>
+
+    <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="false">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path class="sound-toggle__body" d="M5 12h5l7-6v20l-7-6H5z" />
+        <path class="sound-toggle__on" d="M21 11c2 2 2 8 0 10M24.5 8c4 4 4 12 0 16" />
+        <path class="sound-toggle__off" d="M21 12l7 8M28 12l-7 8" />
+      </svg>
+      <span data-sound-label>Som desligado</span>
+    </button>
+
+    <button class="motion-toggle" type="button" data-motion-toggle aria-label="Pausar animações">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path class="motion-toggle__pause" d="M11.5 8.5c.4 5 .2 10-.3 15M20.5 8.2c.3 5.2.3 10.4-.1 15.4" />
+        <path class="motion-toggle__play" d="M10.5 7.5c5.6 2.6 10.4 5.5 14.3 8.6-4.1 3-8.8 5.9-14.3 8.5.4-5.7.4-11.4 0-17.1z" />
+      </svg>
+      <span data-motion-label>Pausar</span>
+    </button>
+  </header>
+
+  <main id="topo">
+    <!-- ABERTURA: folha pautada viva, pop-up 2.5D e caderno interativo -->
+    <section class="hero is-awake" aria-labelledby="hero-title" data-hero>
+      <canvas class="hero__canvas" data-doodles aria-label="Folha de caderno interativa: desenhe na página e veja seus rabiscos ganharem olhos, pernas e vida." role="img"></canvas>
+
+      <svg class="hero__ground" viewBox="0 0 1000 14" preserveAspectRatio="none" aria-hidden="true">
+        <path class="hero__ground-line" pathLength="1" d="M0 7C120 5 230 9 360 6S610 8 760 6 920 8 1000 6" />
+        <path class="hero__ground-echo" pathLength="1" d="M40 10C200 9 330 12 520 10S800 11 960 10" />
+      </svg>
+      <div class="hero__floor" aria-hidden="true"></div>
+
+      <!-- Palco 2.5D à direita com fotos reais em polaroides recortadas -->
+      <div class="hero__stage" aria-hidden="true">
+        <div class="standee standee--side">
+          <span class="standee__floorshadow"></span>
+          <div class="standee__fold">
+            <div class="standee__pop">
+              <div class="polaroid-cutout">
+                <span class="tape"></span>
+                <img src="assets/photos/dia-estudante.jpg" alt="Estudante do Grupo Educacional São Domingos">
+                <span class="polaroid-cutout__cap">Protagonismo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="standee standee--main">
+          <span class="standee__floorshadow"></span>
+          <div class="standee__fold">
+            <div class="standee__pop">
+              <div class="polaroid-cutout">
+                <span class="tape"></span>
+                <img src="assets/photos/fachada-sao-domingos.jpg" alt="Fachada do Colégio São Domingos em Arcoverde-PE">
+                <span class="polaroid-cutout__cap">Arcoverde-PE · +1.000 alunos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="margin-note hero__meet">40 anos educando<br>com amor e excelência!</p>
+      </div>
+
+      <!-- Conteúdo principal da abertura -->
+      <div class="hero__copy">
+        <h1 id="hero-title" class="hero__title">
+          <span class="hero__copied">
+            <s>Aprender só decorando o quadro.</s>
+            <span class="hero__void" aria-hidden="true">conforme o modelo</span>
+          </span>
+          <span class="line lettering" data-text="Educando com">Educando com</span>
+          <span class="line lettering" data-text="amor desde 1986.">amor desde <mark class="marker-word">1986.</mark></span>
+        </h1>
+
+        <p class="hero__lead">
+          Há 40 anos, o Grupo Educacional São Domingos une afeto, formação socioemocional e excelência acadêmica em Arcoverde-PE — da Educação Infantil ao Ensino Médio 2027.
+        </p>
+
+        <div class="hero__schools">
+          <a class="school-badge" href="#contato">
+            <img src="assets/logos/colegio-sao-domingos.png" alt="Logo Colégio São Domingos">
+            <span>Infantil ao Médio</span>
+          </a>
+          <a class="school-badge" href="#contato">
+            <img src="assets/logos/escola-harmonia.png" alt="Logo Escola Harmonia">
+            <span>Infantil ao 9º Ano</span>
+          </a>
+        </div>
+
+        <div class="hero__actions">
+          <a class="btn btn--marker" href="#contato">Matrículas &amp; Visita</a>
+          <a class="btn btn--paper" href="#segmentos">Ver os segmentos <i class="ico ico--arrow" aria-hidden="true"></i></a>
+        </div>
+
+        <!-- Estojo de canetas interativo -->
+        <div class="toolbox" role="group" aria-label="Estojo de canetas para desenhar na folha">
+          <div class="pens" role="radiogroup" aria-label="Cor da caneta">
+            <button class="pen" type="button" role="radio" aria-checked="true" data-pen="#1018ad" style="--pen:#1018ad" aria-label="Caneta Azul"></button>
+            <button class="pen" type="button" role="radio" aria-checked="false" data-pen="#d42a2f" style="--pen:#d42a2f" aria-label="Caneta Vermelha"></button>
+            <button class="pen" type="button" role="radio" aria-checked="false" data-pen="#e3611a" style="--pen:#e3611a" aria-label="Caneta Laranja"></button>
+            <button class="pen" type="button" role="radio" aria-checked="false" data-pen="#1f7a34" style="--pen:#1f7a34" aria-label="Caneta Verde"></button>
+          </div>
+          <button class="toolbox__btn btn--paper toolbox__draw" type="button" data-doodle-demo><i class="ico ico--pen" aria-hidden="true"></i> Rabiscar na folha</button>
+          <output class="toolbox__count" data-doodle-count aria-live="polite">nenhum rabisco vivo</output>
+          <button class="toolbox__clear" type="button" data-doodle-clear hidden>apagar</button>
+        </div>
+      </div>
+
+      <p class="hero__hint margin-note" data-doodle-hint aria-hidden="true">
+        <svg viewBox="0 0 180 130" class="hint-loop">
+          <path d="M92 14c40-4 76 16 72 52-4 38-52 56-92 50C30 110 10 86 16 58 22 28 56 14 96 14" />
+        </svg>
+        <span data-hint-text>rabisque aqui</span>
+      </p>
+
+      <button class="motto" type="button" data-infinity aria-label="Ver lema dos 40 anos">
+        <svg viewBox="0 0 60 30" aria-hidden="true">
+          <path d="M30 15c-6-9-20-12-24-3s10 14 24 3 20-12 24-3-10 14-24 3" />
+        </svg>
+        <span>40 ANOS <br>1986–2026</span>
+      </button>
+
+      <a class="hero__next" href="#proposta">
+        <span>vire a página</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7" /></svg>
+      </a>
+    </section>
+
+    <!-- FAIXA AMARELA INCLINADA -->
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <span>Educação Infantil</span><i class="ico ico--star"></i>
+        <span>Ensino Fundamental I e II</span><i class="ico ico--star"></i>
+        <span>Ensino Médio 2027</span><i class="ico ico--star"></i>
+        <span>Programa Bilíngue Macmillan</span><i class="ico ico--star"></i>
+        <span>GGE Sistema de Ensino</span><i class="ico ico--star"></i>
+        <span>Sistema Positivo</span><i class="ico ico--star"></i>
+        <span>Escola da Inteligência</span><i class="ico ico--star"></i>
+        <span>Árvore de Livros</span><i class="ico ico--star"></i>
+        <span>4,8★ no Google</span><i class="ico ico--star"></i>
+        <span>Educação Infantil</span><i class="ico ico--star"></i>
+        <span>Ensino Fundamental I e II</span><i class="ico ico--star"></i>
+        <span>Ensino Médio 2027</span><i class="ico ico--star"></i>
+        <span>Programa Bilíngue Macmillan</span><i class="ico ico--star"></i>
+        <span>GGE Sistema de Ensino</span><i class="ico ico--star"></i>
+        <span>Sistema Positivo</span><i class="ico ico--star"></i>
+        <span>Escola da Inteligência</span><i class="ico ico--star"></i>
+        <span>Árvore de Livros</span><i class="ico ico--star"></i>
+        <span>4,8★ no Google</span><i class="ico ico--star"></i>
+      </div>
+    </div>
+
+    <!-- ATO 2: Do modelo rígido ao aprendizado vivo -->
+    <section class="auto" id="proposta" aria-labelledby="auto-title">
+      <header class="section-head">
+        <h2 id="auto-title" class="section-title section-title--stack" data-underline>
+          <span><span class="stamp-line">Ensino em série.</span></span>
+          <span class="lettering" data-text="Cada aluno é único.">Cada aluno é único.</span>
+        </h2>
+        <p class="section-lead">
+          Aqui ninguém é tratado como cópia em fila. Passe a caneta por cima das formas rígidas para despertar criatividade, acolhimento e brilho próprio.
+        </p>
+      </header>
+      <figure class="auto__frame">
+        <canvas class="auto__canvas" data-auto-canvas tabindex="0" role="application" aria-roledescription="quadro interativo" aria-label="Figuras padronizadas marcham em linha; passe o mouse ou o dedo sobre elas para transformá-las em traços livres e coloridos."></canvas>
+        <figcaption class="auto__bar">
+          <output data-auto-count aria-live="polite">24 cópias · 0 traços livres</output>
+          <button class="toy__reset" type="button" data-auto-stamp>carimbar de novo</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ATO 3: MESA DE PAPELÃO + CADERNO DE ESPIRAL (Segmentos & Plataformas) -->
+    <section class="games" id="segmentos" aria-labelledby="games-title" data-games>
+      <div class="fold" aria-hidden="true"></div>
+
+      <header class="section-head">
+        <h2 id="games-title" class="section-title games-title" data-underline>
+          <span class="games-title__line">
+            <span class="lettering" data-text="Todas as etapas">Todas as etapas</span>
+            <span class="games-title__aside">(com afeto)</span>
+          </span>
+          <span class="games-title__line">
+            <span class="lettering" data-text="em um só caderno.">em um só caderno.</span>
+          </span>
+        </h2>
+        <p class="section-lead">
+          Escolha uma aba do caderno para folhear do Maternal ao Ensino Médio 2027, nosso Programa Bilíngue e as plataformas digitais.
+        </p>
+      </header>
+
+      <!-- Abas laterais fixas (desktop) -->
+      <nav class="tabs" aria-label="Páginas dos segmentos" data-tabs>
+        <a href="#infantil" data-tab="infantil" aria-current="true"><span>Infantil</span></a>
+        <a href="#fund1" data-tab="fund1"><span>Fund. I</span></a>
+        <a href="#fund2" data-tab="fund2"><span>Fund. II</span></a>
+        <a href="#medio" data-tab="medio"><span>Médio</span></a>
+        <a href="#bilingue" data-tab="bilingue"><span>Bilíngue</span></a>
+        <a href="#plataformas" data-tab="plataformas"><span>Sistemas</span></a>
+      </nav>
+
+      <!-- Diorama em papelão recortado -->
+      <div class="cardscape cardscape--land" aria-hidden="true">
+        <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+          <path d="M0 190 Q240 120 480 175 T960 155 T1440 180 L1440 240 L0 240 Z" fill="#a8825a" />
+          <path d="M0 210 Q320 145 640 195 T1220 175 L1440 195 L1440 240 L0 240 Z" fill="#9a744d" />
+          <g fill="#fffdf7" opacity=".88" transform="translate(180 44) rotate(-6)">
+            <rect width="120" height="72" rx="4" />
+            <path d="M14 20h92M14 38h72M14 54h54" stroke="#1018ad" stroke-width="3" stroke-linecap="round" />
+          </g>
+          <g fill="#ffcf23" transform="translate(1140 50) rotate(8)">
+            <polygon points="45,0 56,28 86,28 62,46 71,75 45,58 19,75 28,46 4,28 34,28" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Caderno em Espiral -->
+      <div class="flipbook is-book" data-flipbook>
+        <div class="flipbook__nav" role="group" aria-label="Folhear páginas do caderno">
+          <button class="btn--paper flipbook__nav-btn" type="button" data-book-prev>← Página anterior</button>
+          <span class="flipbook__counter" data-book-counter>p. 01 de 06 · Educação Infantil</span>
+          <button class="btn--paper flipbook__nav-btn" type="button" data-book-next>Próxima página →</button>
+        </div>
+
+        <div class="flipbook__stage">
+          <div class="flipbook__spiral" aria-hidden="true"></div>
+
+          <!-- p. 01 Educação Infantil -->
+          <article class="sheet is-active" id="infantil" data-sheet="infantil" data-label="Educação Infantil" style="--tilt:-.4deg" aria-labelledby="t-infantil">
+            <div class="sheet__paper">
+              <div class="sheet__meta">
+                <span class="sheet__page">p. 01</span>
+                <span class="stamp stamp--orange">São Domingos &amp; Harmonia</span>
+              </div>
+              <div class="sheet__grid">
+                <div class="sheet__info">
+                  <h3 id="t-infantil" class="sheet__title">Educação Infantil</h3>
+                  <p class="sheet__tagline">Descobertas lúdicas, afeto e os primeiros traços.</p>
+                  <p class="sheet__desc">
+                    Desde 1986 somos referência no cuidado integral da infância. No Maternal e Pré-Escola, cada criança explora o mundo com arte, música, motricidade, inglês lúdico e acolhimento socioemocional.
+                  </p>
+                  <ul class="chips" aria-label="Destaques">
+                    <li>Maternal ao Jardim II</li>
+                    <li>Arte &amp; Ludicidade</li>
+                    <li>Desfile das Letras</li>
+                    <li>Inglês desde cedo</li>
+                  </ul>
+                  <div class="sheet__actions">
+                    <a class="btn btn--marker" href="#contato">Agendar visita</a>
+                  </div>
+                </div>
+                <figure class="toy">
+                  <a class="toy__tease" href="#escolas">
+                    <span>inspirado em Van Gogh</span>
+                    <b>ver projetos do Infantil <i class="ico ico--out" aria-hidden="true"></i></b>
+                  </a>
+                  <span class="tape tape--c" aria-hidden="true"></span>
+                  <div class="toy__frame">
+                    <img src="assets/photos/van-gogh-maternal.jpg" alt="Crianças do Maternal no projeto Meus Olhinhos inspirados em Van Gogh">
+                  </div>
+                  <figcaption class="toy__note">Projeto Meus Olhinhos — criatividade e coordenação no Maternal.</figcaption>
+                </figure>
+                <figure class="cover">
+                  <img src="assets/photos/desfile-letras.jpg" alt="Desfile das Letras na Escola Harmonia">
+                  <figcaption class="cover__caption">Desfile das Letras · Harmonia</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- p. 02 Ensino Fundamental I -->
+          <article class="sheet" id="fund1" data-sheet="fund1" data-label="Ensino Fundamental I" style="--tilt:.35deg" aria-labelledby="t-fund1">
+            <div class="sheet__paper">
+              <div class="sheet__meta">
+                <span class="sheet__page">p. 02</span>
+                <span class="stamp stamp--live">1º ao 5º Ano</span>
+              </div>
+              <div class="sheet__grid">
+                <div class="sheet__info">
+                  <h3 id="t-fund1" class="sheet__title">Ensino Fundamental I</h3>
+                  <p class="sheet__tagline">Leitura viva, ciência na mão e pensamento crítico.</p>
+                  <p class="sheet__desc">
+                    Da Cerimônia da Caneta às mostras do Sistema Solar e ecossistemas, consolidamos alfabetização, raciocínio lógico, leitura digital na Árvore de Livros (+6.600 livros lidos!) e inteligência emocional.
+                  </p>
+                  <ul class="chips" aria-label="Destaques">
+                    <li>1º ao 5º Ano</li>
+                    <li>Craques da Leitura</li>
+                    <li>Feiras de Ciências</li>
+                    <li>Escola da Inteligência</li>
+                  </ul>
+                  <div class="sheet__actions">
+                    <a class="btn btn--marker" href="#contato">Conhecer turmas</a>
+                  </div>
+                </div>
+                <figure class="toy">
+                  <a class="toy__tease" href="#projetos">
+                    <span>mais de 6.600 livros</span>
+                    <b>ver leitura na Árvore <i class="ico ico--out" aria-hidden="true"></i></b>
+                  </a>
+                  <span class="tape tape--c" aria-hidden="true"></span>
+                  <div class="toy__frame">
+                    <img src="assets/photos/sistema-solar.jpg" alt="Mostra de maquetes do Sistema Solar no Ensino Fundamental">
+                  </div>
+                  <figcaption class="toy__note">Mostra de Maquetes do Sistema Solar — aprender construindo.</figcaption>
+                </figure>
+                <figure class="cover">
+                  <img src="assets/photos/cerimonia-caneta.jpg" alt="Cerimônia da Caneta do 3º Ano no Colégio São Domingos">
+                  <figcaption class="cover__caption">Cerimônia da Caneta · 3º Ano</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- p. 03 Ensino Fundamental II -->
+          <article class="sheet" id="fund2" data-sheet="fund2" data-label="Ensino Fundamental II" style="--tilt:-.35deg" aria-labelledby="t-fund2">
+            <div class="sheet__paper">
+              <div class="sheet__meta">
+                <span class="sheet__page">p. 03</span>
+                <span class="stamp stamp--live">6º ao 9º Ano</span>
+              </div>
+              <div class="sheet__grid">
+                <div class="sheet__info">
+                  <h3 id="t-fund2" class="sheet__title">Ensino Fundamental II</h3>
+                  <p class="sheet__tagline">Autonomia, ciência real e resultados de destaque.</p>
+                  <p class="sheet__desc">
+                    Preparamos nossos estudantes para grandes desafios com visitas a laboratórios universitários, Feira do Empreendedorismo, simulados nacionais e conquistas como o 1º lugar no IFPE.
+                  </p>
+                  <ul class="chips" aria-label="Destaques">
+                    <li>6º ao 9º Ano</li>
+                    <li>1º Lugar no IFPE</li>
+                    <li>Empreendedorismo</li>
+                    <li>Aulas de Campo</li>
+                  </ul>
+                  <div class="sheet__actions">
+                    <a class="btn btn--marker" href="#contato">Falar com a coordenação</a>
+                  </div>
+                </div>
+                <figure class="toy">
+                  <a class="toy__tease" href="#projetos">
+                    <span>laboratório de anatomia</span>
+                    <b>arrastar o comparador <i class="ico ico--out" aria-hidden="true"></i></b>
+                  </a>
+                  <span class="tape tape--c" aria-hidden="true"></span>
+                  <div class="toy__frame">
+                    <img src="assets/photos/medicina-7ano.jpg" alt="Alunos do 7º Ano em visita à Faculdade de Medicina do Sertão">
+                  </div>
+                  <figcaption class="toy__note">Turma do 7º Ano na Faculdade de Medicina do Sertão.</figcaption>
+                </figure>
+                <figure class="cover">
+                  <img src="assets/photos/ifpe-primeiro-lugar.jpg" alt="1º Lugar no IFPE — conquista acadêmica do Colégio São Domingos">
+                  <figcaption class="cover__caption">1º Lugar no IFPE · 2026</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- p. 04 Ensino Médio 2027 -->
+          <article class="sheet" id="medio" data-sheet="medio" data-label="Ensino Médio 2027" style="--tilt:.4deg" aria-labelledby="t-medio">
+            <div class="sheet__paper">
+              <div class="sheet__meta">
+                <span class="sheet__page">p. 04</span>
+                <span class="stamp stamp--new">Autorizado · Novidade 2027</span>
+              </div>
+              <div class="sheet__grid">
+                <div class="sheet__info">
+                  <h3 id="t-medio" class="sheet__title">Ensino Médio 2027</h3>
+                  <p class="sheet__tagline">O próximo passo começa aqui. Parceria GGE.</p>
+                  <p class="sheet__desc">
+                    Com autorização oficial da Secretaria de Educação de Pernambuco e força do GGE Sistema de Ensino, inauguramos o Ensino Médio em 2027 no Colégio São Domingos: foco em ENEM, vestibulares e projeto de vida.
+                  </p>
+                  <ul class="chips" aria-label="Destaques">
+                    <li>1ª, 2ª e 3ª Série</li>
+                    <li>GGE Sistema de Ensino</li>
+                    <li>Foco ENEM &amp; Vestibulares</li>
+                    <li>Colégio São Domingos</li>
+                  </ul>
+                  <div class="sheet__actions">
+                    <a class="btn btn--marker" href="#contato">Reservar vaga 2027</a>
+                  </div>
+                </div>
+                <figure class="toy">
+                  <a class="toy__tease" href="#contato">
+                    <span>agora com GGE</span>
+                    <b>garantir pré-matrícula <i class="ico ico--out" aria-hidden="true"></i></b>
+                  </a>
+                  <span class="tape tape--c" aria-hidden="true"></span>
+                  <div class="toy__frame">
+                    <img src="assets/photos/ensino-medio-2027.png" alt="Banner Ensino Médio 2027 Colégio São Domingos com GGE Sistema de Ensino">
+                  </div>
+                  <figcaption class="toy__note">Mais que ensino: preparação de alto nível para a vida e universidade.</figcaption>
+                </figure>
+                <figure class="cover">
+                  <img src="assets/logos/gge.png" alt="GGE Sistema de Ensino" style="object-fit:contain;padding:12px;background:#fffdf7;">
+                  <figcaption class="cover__caption">Parceiro GGE · 2027</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- p. 05 Programa Bilíngue -->
+          <article class="sheet" id="bilingue" data-sheet="bilingue" data-label="Programa Bilíngue" style="--tilt:-.4deg" aria-labelledby="t-bilingue">
+            <div class="sheet__paper">
+              <div class="sheet__meta">
+                <span class="sheet__page">p. 05</span>
+                <span class="stamp stamp--purple">Macmillan Education</span>
+              </div>
+              <div class="sheet__grid">
+                <div class="sheet__info">
+                  <h3 id="t-bilingue" class="sheet__title">Programa Bilíngue</h3>
+                  <p class="sheet__tagline">Agora somos bilíngue — e bilíngue é Macmillan.</p>
+                  <p class="sheet__desc">
+                    Imersão natural na língua inglesa desde a Educação Infantil, integrando projetos, cultura global, conversação e material internacional Macmillan Education dentro da rotina escolar.
+                  </p>
+                  <ul class="chips" aria-label="Destaques">
+                    <li>Macmillan Education</li>
+                    <li>Imersão comunicativa</li>
+                    <li>Projetos em inglês</li>
+                    <li>Ambas as escolas</li>
+                  </ul>
+                  <div class="sheet__actions">
+                    <a class="btn btn--marker" href="#contato">Saber mais</a>
+                  </div>
+                </div>
+                <figure class="toy">
+                  <span class="tape tape--c" aria-hidden="true"></span>
+                  <div class="toy__frame">
+                    <img src="assets/logos/macmillan-bilingue.png" alt="Agora somos bilíngue — Programa Bilíngue Macmillan Education" style="object-fit:contain;background:#0a2463;">
+                  </div>
+                  <figcaption class="toy__note">Formação global sem perder a raiz e o cuidado humano.</figcaption>
+                </figure>
+                <figure class="cover">
+                  <img src="assets/photos/dia-estudante.jpg" alt="Estudante com globo terrestre e livros">
+                  <figcaption class="cover__caption">Cidadania Global</figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- p. 06 Sistemas & Plataformas -->
+          <article class="sheet" id="plataformas" data-sheet="plataformas" data-label="Sistemas & Plataformas" style="--tilt:.3deg" aria-labelledby="t-plataformas">
+            <div class="sheet__paper">
+              <div class="sheet__meta">
+                <span class="sheet__page">p. 06</span>
+                <span class="stamp stamp--cyan">Ecossistema Digital</span>
+              </div>
+              <div class="sheet__grid">
+                <div class="sheet__info">
+                  <h3 id="t-plataformas" class="sheet__title">Sistemas &amp; Portais</h3>
+                  <p class="sheet__tagline">Tecnologia a serviço da família e da aprendizagem.</p>
+                  <p class="sheet__desc">
+                    Nossas plataformas conectam pais, alunos e professores em tempo real com comunicados, leitura gamificada, realidade aumentada e formação socioemocional.
+                  </p>
+                  <ul class="chips" aria-label="Destaques">
+                    <li>ClipEscola</li>
+                    <li>Positivo On &amp; GGE</li>
+                    <li>Árvore de Livros</li>
+                    <li>Escola da Inteligência</li>
+                  </ul>
+                </div>
+                <div class="platforms-mini" style="grid-column: span 2;">
+                  <a class="platform-card" href="https://www.clipescola.com.br/acesso/login-responsavel.xhtml" target="_blank" rel="noopener">
+                    <img src="assets/logos/clipescola.png" alt="ClipEscola">
+                    <div>
+                      <strong>ClipEscola</strong>
+                      <small>Comunicação escola-família e boletins</small>
+                    </div>
+                  </a>
+                  <a class="platform-card" href="https://positivoon.com.br/entrar/" target="_blank" rel="noopener">
+                    <img src="assets/logos/positivo.jpg" alt="Sistema Positivo de Ensino">
+                    <div>
+                      <strong>Positivo On</strong>
+                      <small>Simulados, conteúdos e RA + Digital</small>
+                    </div>
+                  </a>
+                  <a class="platform-card" href="https://auth.arvore.com.br/app-v2/login?response_type=code&client_id=arvore&redirect_uri=https%3A%2F%2Flivros.arvore.com.br%2Fapi-arvore%2Fauth%2Fcallback&state=eyJyZWRpcmVjdCI6Ii8ifQ" target="_blank" rel="noopener">
+                    <img src="assets/logos/arvore-livros.png" alt="Árvore de Livros">
+                    <div>
+                      <strong>Árvore de Livros</strong>
+                      <small>Biblioteca digital (+6.600 livros lidos)</small>
+                    </div>
+                  </a>
+                  <a class="platform-card" href="https://escoladainteligencia.com.br/" target="_blank" rel="noopener">
+                    <img src="assets/logos/escola-inteligencia.png" alt="Escola da Inteligência">
+                    <div>
+                      <strong>Escola da Inteligência</strong>
+                      <small>Educação socioemocional (Dr. Augusto Cury)</small>
+                    </div>
+                  </a>
+                  <div class="platform-card">
+                    <img src="assets/logos/ra-digital.png" alt="RA + Digital">
+                    <div>
+                      <strong>RA + Digital</strong>
+                      <small>Realidade aumentada 3D nas aulas</small>
+                    </div>
+                  </div>
+                  <div class="platform-card">
+                    <img src="assets/logos/gge.png" alt="GGE Sistema de Ensino">
+                    <div>
+                      <strong>GGE Sistema de Ensino</strong>
+                      <small>Alta performance para o Ensino Médio 2027</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="staples" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <!-- ATO 4: ESCOLAS, LIDERANÇA & GALERIA (Elenco) -->
+    <section class="cast" id="escolas" aria-labelledby="cast-title" data-cast>
+      <header class="section-head">
+        <h2 id="cast-title" class="section-title" data-underline>
+          <span class="lettering" data-text="Quem faz o São Domingos">Quem faz o São Domingos</span>
+        </h2>
+        <p class="section-lead">Passe o mouse ou toque para conhecer nossa história, unidades e gestão.</p>
+      </header>
+
+      <ul class="cast__line">
+        <li style="--w:16%; --rot:-3deg">
+          <button class="figure" type="button" aria-describedby="c-socorro">
+            <img src="assets/photos/tia-socorro.jpg" alt="Tia Socorro Mendes, fundadora do Grupo Educacional São Domingos">
+          </button>
+          <span class="figure__tag">Tia Socorro</span>
+          <p class="figure__note" id="c-socorro">Em 1986, junto com Sr. Domingos, fundamos um ensino humano que hoje transforma mais de 1.000 alunos.<small>Fundadora · 40 Anos de História</small></p>
+        </li>
+        <li style="--w:16%; --rot:2deg">
+          <button class="figure figure--logo" type="button" aria-describedby="c-sd">
+            <img src="assets/logos/colegio-sao-domingos.png" alt="Colégio São Domingos">
+          </button>
+          <span class="figure__tag">Colégio São Domingos</span>
+          <p class="figure__note" id="c-sd">Da Educação Infantil ao Ensino Médio 2027.<small>R. Jovêntino Padilha · Tamboril, Arcoverde-PE</small></p>
+        </li>
+        <li style="--w:16%; --rot:-2deg">
+          <button class="figure" type="button" aria-describedby="c-antonio">
+            <img src="assets/photos/dir-antonio.jpg" alt="Antonio Rodrigues, Diretor do Colégio São Domingos">
+          </button>
+          <span class="figure__tag">Antonio Rodrigues</span>
+          <p class="figure__note" id="c-antonio">Educação com seriedade, inovação tecnológica e preparação real para os grandes sonhos.<small>Diretor · Colégio São Domingos</small></p>
+        </li>
+        <li style="--w:16%; --rot:2.5deg">
+          <button class="figure" type="button" aria-describedby="c-flavia">
+            <img src="assets/photos/dir-flavia.jpg" alt="Flavia Emanuella, Diretora da Escola Harmonia">
+          </button>
+          <span class="figure__tag">Flavia Emanuella</span>
+          <p class="figure__note" id="c-flavia">Acolhemos cada criança de forma individualizada, unindo valores humanos e excelência.<small>Diretora · Escola Harmonia</small></p>
+        </li>
+        <li style="--w:16%; --rot:-1.5deg">
+          <button class="figure" type="button" aria-describedby="c-charleny">
+            <img src="assets/photos/coord-charleny.jpg" alt="Charleny Ramalho, Coordenadora Pedagógica da Escola Harmonia">
+          </button>
+          <span class="figure__tag">Charleny Ramalho</span>
+          <p class="figure__note" id="c-charleny">Acompanhamento pedagógico próximo às famílias e projetos que dão gosto de aprender.<small>Coordenadora Pedagógica · Harmonia</small></p>
+        </li>
+        <li style="--w:16%; --rot:3deg">
+          <button class="figure figure--logo" type="button" aria-describedby="c-harmonia">
+            <img src="assets/logos/escola-harmonia.png" alt="Escola Harmonia">
+          </button>
+          <span class="figure__tag">Escola Harmonia</span>
+          <p class="figure__note" id="c-harmonia">Educação Infantil, Fundamental I e II até o 9º ano.<small>Rua Francisco Galdino Viana, 290 · São Miguel</small></p>
+        </li>
+      </ul>
+
+      <!-- Galeria 3x4 presa com fita crepe -->
+      <div class="cast-more">
+        <p class="cast-more__title">E tem muito mais acontecendo nas nossas escolas (clique para ampliar):</p>
+
+        <div class="cast-more__group">
+          <h3 class="cast-more__game">no Colégio São Domingos</h3>
+          <ul class="cast-more__faces">
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/fachada-sao-domingos.jpg" data-cap="Colégio São Domingos — Tradição e ensino de excelência desde 1986 em Arcoverde-PE"><img src="assets/photos/fachada-sao-domingos.jpg" alt=""><span>40 Anos (1986–2026)</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/festival-esportivo.jpg" data-cap="Festival Esportivo Interclasses — união, respeito e trabalho em equipe"><img src="assets/photos/festival-esportivo.jpg" alt=""><span>Festival Esportivo</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/feira-empreendedorismo.jpg" data-cap="Feira do Empreendedorismo — protagonismo juvenil na prática"><img src="assets/photos/feira-empreendedorismo.jpg" alt=""><span>Empreendedorismo</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/medicina-7ano.jpg" data-cap="7º Ano em visita ao laboratório da Faculdade de Medicina do Sertão"><img src="assets/photos/medicina-7ano.jpg" alt=""><span>Medicina do Sertão</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/arraia-sd.jpg" data-cap="Arraiá do São Domingos — A Feira de Caruaru"><img src="assets/photos/arraia-sd.jpg" alt=""><span>Arraiá Cultural</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/semana-familia.jpg" data-cap="Semana da Família — escola e casa caminhando juntas"><img src="assets/photos/semana-familia.jpg" alt=""><span>Semana da Família</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/primeiro-dia-aula.jpg" data-cap="Acolhimento especial no primeiro dia de aula"><img src="assets/photos/primeiro-dia-aula.jpg" alt=""><span>Volta às Aulas</span></button></li>
+          </ul>
+        </div>
+
+        <div class="cast-more__group">
+          <h3 class="cast-more__game">na Escola Harmonia</h3>
+          <ul class="cast-more__faces">
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/sanfonarte.jpg" data-cap="Projeto SanfonArte — valorizando o forró pé de serra e a cultura nordestina"><img src="assets/photos/sanfonarte.jpg" alt=""><span>SanfonArte</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/vale-catimbau.jpg" data-cap="Aula de campo no Vale do Catimbau (3º e 5º Anos)"><img src="assets/photos/vale-catimbau.jpg" alt=""><span>Vale do Catimbau</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/noite-candeeiro.jpg" data-cap="Noite do Candeeiro — literatura, poesia e tradição regional (5º Ano)"><img src="assets/photos/noite-candeeiro.jpg" alt=""><span>Noite do Candeeiro</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/craques-leitura.jpg" data-cap="Os Craques da Leitura — incentivo à leitura desde a infância"><img src="assets/photos/craques-leitura.jpg" alt=""><span>Craques da Leitura</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/simulado-positivo.jpg" data-cap="Simulado Positivo 5º Ano — acompanhamento pedagógico contínuo"><img src="assets/photos/simulado-positivo.jpg" alt=""><span>Simulado Positivo</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/primeiro-dia-harmonia.jpg" data-cap="Alegria no retorno às aulas na Escola Harmonia"><img src="assets/photos/primeiro-dia-harmonia.jpg" alt=""><span>Acolhida Harmonia</span></button></li>
+            <li><button class="cast-more__btn" type="button" data-photo="assets/photos/matriculas-abertas.png" data-cap="Matrículas Abertas — Colégio São Domingos & Escola Harmonia"><img src="assets/photos/matriculas-abertas.png" alt=""><span>Matrículas Abertas</span></button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATO 5: COMPARADOR COM LÁPIS (Da teoria à vivência) -->
+    <section class="compare" id="projetos" aria-labelledby="compare-title" data-compare>
+      <header class="section-head">
+        <h2 id="compare-title" class="section-title" data-underline>
+          <span class="lettering" data-text="Do caderno à vivência">Do caderno à vivência</span>
+        </h2>
+        <p class="section-lead">Escolha um projeto e arraste o lápis para transformar o esboço em experiência real.</p>
+      </header>
+
+      <div class="compare__maps" role="group" aria-label="Escolher projeto escolar">
+        <button type="button" data-photo="assets/photos/medicina-7ano.jpg" data-alt="Alunos do 7º Ano na Faculdade de Medicina do Sertão" aria-pressed="true">
+          <img src="assets/photos/medicina-7ano.jpg" alt="">
+          <span>Ciências &amp; Saúde<small>Faculdade de Medicina</small></span>
+        </button>
+        <button type="button" data-photo="assets/photos/festival-esportivo.jpg" data-alt="Estudantes no Festival Esportivo Interclasses" aria-pressed="false">
+          <img src="assets/photos/festival-esportivo.jpg" alt="">
+          <span>Esportes<small>Festival Interclasses</small></span>
+        </button>
+        <button type="button" data-photo="assets/photos/sanfonarte.jpg" data-alt="Apresentação cultural do projeto SanfonArte" aria-pressed="false">
+          <img src="assets/photos/sanfonarte.jpg" alt="">
+          <span>Cultura Regional<small>Projeto SanfonArte</small></span>
+        </button>
+        <button type="button" data-photo="assets/photos/feira-empreendedorismo.jpg" data-alt="Feira do Empreendedorismo com estudantes" aria-pressed="false">
+          <img src="assets/photos/feira-empreendedorismo.jpg" alt="">
+          <span>Empreendedorismo<small>Feira de Projetos</small></span>
+        </button>
+        <button type="button" data-photo="assets/photos/vale-catimbau.jpg" data-alt="Aula de campo no Vale do Catimbau" aria-pressed="false">
+          <img src="assets/photos/vale-catimbau.jpg" alt="">
+          <span>Meio Ambiente<small>Vale do Catimbau</small></span>
+        </button>
+        <button type="button" data-photo="assets/photos/sistema-solar.jpg" data-alt="Maquetes do Sistema Solar produzidas pelos alunos" aria-pressed="false">
+          <img src="assets/photos/sistema-solar.jpg" alt="">
+          <span>Astronomia<small>Sistema Solar</small></span>
+        </button>
+      </div>
+
+      <div class="compare__frame" style="--pos:50%" data-compare-frame>
+        <span class="tape tape--l" aria-hidden="true"></span>
+        <span class="tape tape--r" aria-hidden="true"></span>
+        <img class="compare__render" src="assets/photos/medicina-7ano.jpg" alt="Alunos do 7º Ano na Faculdade de Medicina do Sertão" data-compare-render>
+        <div class="compare__sketch" aria-hidden="true">
+          <img class="compare__doodle" src="assets/photos/medicina-7ano.jpg" alt="" data-compare-doodle>
+        </div>
+        <div class="compare__pencil" aria-hidden="true"><span></span></div>
+        <span class="compare__label compare__label--l" aria-hidden="true">no caderno</span>
+        <span class="compare__label compare__label--r" aria-hidden="true">na prática</span>
+        <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Revelar foto do projeto escolar" data-compare-range>
+      </div>
+    </section>
+
+    <!-- ATO 6: AVIÕES DE PAPEL ENTRE AS ESCOLAS + CADERNOS QUE ABREM -->
+    <section class="finale" id="vivencias" aria-labelledby="margins-title">
+      <div class="margins" data-margins>
+        <header class="section-head">
+          <h2 id="margins-title" class="section-title" data-underline>
+            <span class="lettering" data-text="Duas escolas, um mesmo propósito.">Duas escolas, um mesmo propósito.</span>
+          </h2>
+          <p class="section-lead">Clique num aviãozinho para ler um destaque do Grupo, ou arraste a partir do caderno para lançar outro.</p>
+        </header>
+        <div class="margins__desk">
+          <div class="margins__edge margins__edge--ours" aria-hidden="true">
+            <p class="margins__hint margins__hint--throw">Colégio São Domingos · Arraste daqui para lançar</p>
+          </div>
+          <div class="margins__edge margins__edge--other" aria-hidden="true">
+            <p class="margins__hint margins__hint--catch">Escola Harmonia · Clique nos aviões!</p>
+          </div>
+          <canvas class="margins__canvas" data-margins-canvas tabindex="0" role="application" aria-roledescription="mini jogo interativo" aria-label="Aviões de papel voam entre o Colégio São Domingos e a Escola Harmonia."></canvas>
+        </div>
+      </div>
+
+      <!-- Cadernos fechados que abrem ao passar o mouse -->
+      <div class="picks-block" id="portais">
+        <header class="section-head">
+          <h2 class="section-title" data-underline>
+            <span class="lettering" data-text="Escolha a próxima página.">Escolha a próxima página.</span>
+          </h2>
+          <p class="section-lead">Acesse rapidamente nossos portais, redes sociais e canais oficiais.</p>
+        </header>
+
+        <ul class="picks">
+          <li style="--r:-3deg">
+            <a href="https://www.clipescola.com.br/acesso/login-responsavel.xhtml" target="_blank" rel="noopener">
+              <span class="pick__book">
+                <span class="pick__page">Boletins, agenda e comunicados em tempo real para a família.</span>
+                <span class="pick__cover" style="--cover-bg:#0e7490">
+                  <img src="assets/logos/clipescola.png" alt="ClipEscola">
+                  <b>ClipEscola</b>
+                </span>
+              </span>
+              <span>Portal da Família<small>acessar login</small></span>
+            </a>
+          </li>
+          <li style="--r:2deg">
+            <a href="https://positivoon.com.br/entrar/" target="_blank" rel="noopener">
+              <span class="pick__book">
+                <span class="pick__page">Trilhas, simulados e conteúdos digitais do Sistema Positivo.</span>
+                <span class="pick__cover" style="--cover-bg:#1018ad">
+                  <img src="assets/logos/positivo.jpg" alt="Positivo On">
+                  <b>Positivo On</b>
+                </span>
+              </span>
+              <span>Ambiente Digital<small>área do aluno</small></span>
+            </a>
+          </li>
+          <li style="--r:-1.5deg">
+            <a href="https://auth.arvore.com.br/app-v2/login?response_type=code&client_id=arvore&redirect_uri=https%3A%2F%2Flivros.arvore.com.br%2Fapi-arvore%2Fauth%2Fcallback&state=eyJyZWRpcmVjdCI6Ii8ifQ" target="_blank" rel="noopener">
+              <span class="pick__book">
+                <span class="pick__page">Mais de 6.600 livros lidos no 1º semestre pelos nossos alunos!</span>
+                <span class="pick__cover" style="--cover-bg:#1f7a34">
+                  <img src="assets/logos/arvore-livros.png" alt="Árvore de Livros">
+                  <b>Árvore</b>
+                </span>
+              </span>
+              <span>Árvore de Livros<small>biblioteca digital</small></span>
+            </a>
+          </li>
+          <li style="--r:2.5deg">
+            <a href="https://www.instagram.com/colegiosaodomingos/" target="_blank" rel="noopener">
+              <span class="pick__book">
+                <span class="pick__page">Acompanhe eventos, aprovações e o dia a dia no Tamboril.</span>
+                <span class="pick__cover" style="--cover-bg:#d42a2f">
+                  <img src="assets/logos/colegio-sao-domingos.png" alt="Colégio São Domingos">
+                  <b>Instagram</b>
+                </span>
+              </span>
+              <span>@colegiosaodomingos<small>seguir escola</small></span>
+            </a>
+          </li>
+          <li style="--r:-2deg">
+            <a href="https://www.instagram.com/harmonia.escola/" target="_blank" rel="noopener">
+              <span class="pick__book">
+                <span class="pick__page">Veja os projetos da Educação Infantil ao 9º ano no São Miguel.</span>
+                <span class="pick__cover" style="--cover-bg:#e3611a">
+                  <img src="assets/logos/escola-harmonia.png" alt="Escola Harmonia">
+                  <b>Instagram</b>
+                </span>
+              </span>
+              <span>@harmonia.escola<small>seguir escola</small></span>
+            </a>
+          </li>
+          <li style="--r:1.5deg">
+            <a href="https://educacionalsaodomingos.com.br/trabalhe-conosco" target="_blank" rel="noopener">
+              <span class="pick__book">
+                <span class="pick__page">Quer ensinar e transformar vidas em Arcoverde? Envie seu currículo!</span>
+                <span class="pick__cover" style="--cover-bg:#7a3fb5">
+                  <img src="assets/logos/grupo-40-anos.png" alt="Grupo Educacional São Domingos">
+                  <b>Faça Parte</b>
+                </span>
+              </span>
+              <span>Trabalhe Conosco<small>enviar currículo</small></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- UNIDADES, MATRÍCULAS & CONTATO -->
+    <section class="units" id="contato" aria-labelledby="units-title">
+      <header class="section-head">
+        <h2 id="units-title" class="section-title" data-underline>
+          <span class="lettering" data-text="Venha conhecer nossas escolas">Venha conhecer nossas escolas</span>
+        </h2>
+        <p class="section-lead">Atendimento de segunda a sexta, das 7h às 18h, em Arcoverde-PE. Avaliação 4,8★ no Google.</p>
+      </header>
+
+      <div class="units__grid">
+        <article class="unit-card">
+          <span class="tape tape--c" aria-hidden="true"></span>
+          <div class="unit-card__head">
+            <img src="assets/logos/colegio-sao-domingos.png" alt="Logo Colégio São Domingos">
+            <h3>Colégio São Domingos</h3>
+          </div>
+          <ul class="unit-card__list">
+            <li><strong>Segmentos:</strong> Educação Infantil, Fundamental I, II e Ensino Médio (2027)</li>
+            <li><strong>Endereço:</strong> R. Jovêntino Padilha - Tamboril, Arcoverde - PE, <span style="white-space:nowrap">56512-150</span></li>
+            <li><strong>Telefone / WhatsApp:</strong> <span style="white-space:nowrap">(87) 99162-2884</span></li>
+            <li><strong>Horário:</strong> Seg à Sex: 7h às 18h</li>
+          </ul>
+          <div class="unit-card__actions">
+            <a class="btn btn--marker" href="https://wa.me/5587991622884?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20matr%C3%ADculas%20no%20Col%C3%A9gio%20S%C3%A3o%20Domingos." target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn--paper" href="https://www.google.com/maps/search/?api=1&query=Colegio+Sao+Domingos+R+Joventino+Padilha+Tamboril+Arcoverde+PE" target="_blank" rel="noopener">Ver no mapa</a>
+          </div>
+        </article>
+
+        <article class="unit-card">
+          <span class="tape tape--c" aria-hidden="true"></span>
+          <div class="unit-card__head">
+            <img src="assets/logos/escola-harmonia.png" alt="Logo Escola Harmonia">
+            <h3>Escola Harmonia</h3>
+          </div>
+          <ul class="unit-card__list">
+            <li><strong>Segmentos:</strong> Educação Infantil, Fundamental I e II até o 9º ano</li>
+            <li><strong>Endereço:</strong> Rua Francisco Galdino Viana, 290 - São Miguel, Arcoverde - PE, <span style="white-space:nowrap">56510-430</span></li>
+            <li><strong>Telefone / WhatsApp:</strong> <span style="white-space:nowrap">(87) 3822-2424</span></li>
+            <li><strong>Horário:</strong> Seg à Sex: 7h às 18h</li>
+          </ul>
+          <div class="unit-card__actions">
+            <a class="btn btn--marker" href="https://wa.me/558738222424?text=Ol%C3%A1!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20matr%C3%ADculas%20na%20Escola%20Harmonia." target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn--paper" href="https://www.google.com/maps/search/?api=1&query=Escola+Harmonia+Rua+Francisco+Galdino+Viana+290+Arcoverde+PE" target="_blank" rel="noopener">Ver no mapa</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Formulário rápido de interesse / visita -->
+      <form class="visit-form" data-visit-form>
+        <span class="tape tape--l" aria-hidden="true"></span>
+        <span class="tape tape--r" aria-hidden="true"></span>
+        <h3>Agende uma visita ou solicite informações</h3>
+        <p>Preencha os dados abaixo e envie direto para o WhatsApp da unidade escolhida.</p>
+        <div class="visit-form__fields">
+          <label>
+            Nome do responsável
+            <input type="text" name="responsavel" required placeholder="Seu nome completo">
+          </label>
+          <label>
+            Escola de interesse
+            <select name="unidade" required>
+              <option value="5587991622884">Colégio São Domingos (Tamboril)</option>
+              <option value="558738222424">Escola Harmonia (São Miguel)</option>
+            </select>
+          </label>
+          <label>
+            Série / Segmento
+            <select name="serie" required>
+              <option value="Educação Infantil">Educação Infantil (Maternal ao Jardim II)</option>
+              <option value="Ensino Fundamental I">Ensino Fundamental I (1º ao 5º ano)</option>
+              <option value="Ensino Fundamental II">Ensino Fundamental II (6º ao 9º ano)</option>
+              <option value="Ensino Médio 2027">Ensino Médio 2027 (GGE)</option>
+            </select>
+          </label>
+          <label>
+            Telefone / WhatsApp
+            <input type="tel" name="telefone" required placeholder="(87) 9 0000-0000">
+          </label>
+        </div>
+        <div class="visit-form__submit">
+          <button class="btn btn--marker" type="submit">Enviar no WhatsApp</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- RODAPÉ: Diorama de papelão 2.5D com fotos recortadas + rabisco do visitante -->
+  <footer class="foot--home" aria-labelledby="foot-title">
+    <div class="foot__frame" data-foot-stage aria-hidden="true">
+      <div class="foot__box">
+        <div class="foot__layer" data-depth=".12">
+          <!-- Sol e nuvens recortados em papelão -->
+          <svg class="foot__sun" viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="34" fill="#ffcf23" stroke="#e2a800" stroke-width="4" />
+            <g stroke="#ffcf23" stroke-width="6" stroke-linecap="round">
+              <path d="M60 6v14M60 100v14M6 60h14M100 60h14M22 22l10 10M88 88l10 10M98 22L88 32M32 88L22 98" />
+            </g>
+          </svg>
+          <svg class="foot__cloud foot__cloud--a" viewBox="0 0 200 90">
+            <path d="M30 74h136a24 24 0 0 0 4-47 34 34 0 0 0-64-12 28 28 0 0 0-48 18 22 22 0 0 0-28 41z" fill="#fffdf7" stroke="#d9d1bc" stroke-width="3" />
+          </svg>
+          <svg class="foot__cloud foot__cloud--b" viewBox="0 0 200 90">
+            <path d="M30 74h136a24 24 0 0 0 4-47 34 34 0 0 0-64-12 28 28 0 0 0-48 18 22 22 0 0 0-28 41z" fill="#fffdf7" stroke="#d9d1bc" stroke-width="3" />
+          </svg>
+        </div>
+        <div class="foot__layer" data-depth=".3">
+          <svg class="foot__hills" viewBox="0 0 1440 260" preserveAspectRatio="none">
+            <path d="M0 160 Q280 50 560 150 T1120 110 T1440 160 L1440 260 L0 260 Z" fill="#a8825a" />
+          </svg>
+        </div>
+        <div class="foot__layer foot__cast" data-depth=".62" data-foot-cast>
+          <span class="foot__standee" style="--i:0; --h:.65"><img src="assets/photos/dia-estudante.jpg" alt=""></span>
+          <span class="foot__standee" style="--i:1; --h:.72"><img src="assets/photos/festival-esportivo.jpg" alt=""></span>
+          <span class="foot__standee" style="--i:2; --h:.84"><img src="assets/photos/fachada-sao-domingos.jpg" alt=""></span>
+          <span class="foot__standee" style="--i:3; --h:.70"><img src="assets/photos/sanfonarte.jpg" alt=""></span>
+        </div>
+        <div class="foot__layer" data-depth="1">
+          <svg class="foot__front" viewBox="0 0 1440 180" preserveAspectRatio="none">
+            <path d="M0 70 Q340 10 720 75 T1440 50 L1440 180 L0 180 Z" fill="#926b44" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <a class="foot__up" href="#topo" aria-label="Voltar ao começo da página">
+      <svg viewBox="0 0 70 120" aria-hidden="true">
+        <path d="M36 114c-9-22 7-40-1-62-4-12-2-26 0-40" />
+        <path d="M35 12 17 34M35 12l17 23" />
+      </svg>
+    </a>
+
+    <button class="motto foot__motto-note" type="button" data-infinity>
+      <svg viewBox="0 0 60 30" aria-hidden="true">
+        <path d="M30 15c-6-9-20-12-24-3s10 14 24 3 20-12 24-3-10 14-24 3" />
+      </svg>
+      <span>40 ANOS <br>1986–2026</span>
+    </button>
+
+    <div class="foot__base">
+      <h2 id="foot-title" class="foot__sign">© 2026 <b>Grupo Educacional São Domingos</b> · Arcoverde-PE</h2>
+      <nav class="foot__links" aria-label="Links institucionais">
+        <a href="#topo">início</a>
+        <a href="#segmentos">segmentos</a>
+        <a href="#escolas">escolas</a>
+        <a href="#contato">matrículas</a>
+        <a href="https://www.instagram.com/colegiosaodomingos/" target="_blank" rel="noopener">instagram são domingos</a>
+        <a href="https://www.instagram.com/harmonia.escola/" target="_blank" rel="noopener">instagram harmonia</a>
+        <a href="https://www.clipescola.com.br/acesso/login-responsavel.xhtml" target="_blank" rel="noopener">clipescola</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Bilhete pop-up do lema -->
+  <p class="apenas-pense" data-apenas-pense aria-live="polite" hidden>
+    <svg viewBox="0 0 60 30" aria-hidden="true">
+      <path d="M30 15c-6-9-20-12-24-3s10 14 24 3 20-12 24-3-10 14-24 3" />
+    </svg>
+    <span>EDUCANDO COM AMOR</span>
+    <small>desde 1986 · Colégio São Domingos &amp; Escola Harmonia</small>
+  </p>
+
+  <!-- Toast do aviãozinho de papel -->
+  <div class="plane-toast" data-plane-toast hidden role="status" aria-live="polite">
+    <strong data-plane-title></strong>
+    <p data-plane-body></p>
+  </div>
+
+  <!-- Modal de ampliação de foto -->
+  <dialog class="photo-modal" data-photo-modal aria-label="Foto ampliada">
+    <img src="" alt="" data-modal-img>
+    <p class="photo-modal__cap" data-modal-cap></p>
+    <button class="btn--paper photo-modal__close" type="button" data-modal-close>Fechar papelzinho</button>
+  </dialog>
+
+  <script defer src="js/app.js"></script>
+</body>
+</html>
